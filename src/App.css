@@ -1,5 +1,7 @@
+/* Reset App styles to avoid conflicts with Tailwind */
 .App {
-  text-align: center;
+  /* Remove text-align: center to avoid conflicts */
+  padding-bottom: 100px; /* Space for navigation menu */
 }
 
 .App-logo {

@@ -1,0 +1,626 @@
+
+{
+  "designSystem": {
+    "name": "Food Delivery App Design System",
+    "version": "1.0.0",
+    "description": "Comprehensive design system extracted from food delivery mobile app featuring red/orange branding, category-based navigation, promotional carousels, and brand showcase layouts",
+    
+    "brandIdentity": {
+      "primaryBrand": {
+        "colors": ["#E53E3E", "#FF4444", "#DC2626"],
+        "personality": "energetic, appetizing, trustworthy",
+        "tone": "friendly, efficient, promotional"
+      },
+      "visualStyle": {
+        "approach": "bold_promotional",
+        "emphasis": "food_imagery_driven",
+        "hierarchy": "promotion_first_then_categories"
+      }
+    },
+
+    "layout": {
+      "screenStructure": {
+        "statusBar": {
+          "style": "light_content",
+          "backgroundColor": "transparent"
+        },
+        "header": {
+          "height": "100-120px",
+          "backgroundColor": "#FFF5F5",
+          "elements": {
+            "locationIndicator": {
+              "position": "top_left",
+              "format": "icon + text",
+              "style": "subtle_gray"
+            },
+            "deliveryTime": {
+              "position": "top_right", 
+              "format": "time_estimate",
+              "style": "prominent_black"
+            },
+            "searchBar": {
+              "position": "bottom_section",
+              "style": "full_width_rounded",
+              "placeholder": "Search restaurants & food",
+              "backgroundColor": "#FFFFFF",
+              "borderRadius": "12px"
+            }
+          }
+        },
+        "mainContent": {
+          "type": "vertical_scroll",
+          "sections": [
+            "promotional_carousel",
+            "categories_horizontal_scroll", 
+            "brands_spotlight_section",
+            "daily_deals_grid"
+          ]
+        },
+        "navigation": {
+          "type": "bottom_tab_bar",
+          "height": "80px",
+          "backgroundColor": "#FFFFFF",
+          "shadow": "top_shadow",
+          "items": 4,
+          "activeIndicator": "red_accent_color"
+        }
+      },
+      
+      "sectionLayouts": {
+        "promotionalCarousel": {
+          "type": "horizontal_scroll",
+          "cardSize": "320px_width_x_160px_height",
+          "spacing": "16px",
+          "padding": "0_20px",
+          "indicators": "dot_pagination_bottom"
+        },
+        "categoriesSection": {
+          "type": "horizontal_scroll",
+          "cardSize": "80px_width_x_100px_height", 
+          "spacing": "12px",
+          "padding": "0_20px",
+          "layout": "icon_top_text_bottom"
+        },
+        "brandsSpotlight": {
+          "type": "horizontal_scroll",
+          "cardSize": "120px_width_x_140px_height",
+          "spacing": "16px", 
+          "padding": "0_20px",
+          "layout": "logo_top_info_bottom"
+        },
+        "dealsGrid": {
+          "type": "vertical_grid",
+          "columns": 2,
+          "cardSize": "flexible_height",
+          "spacing": "12px",
+          "padding": "0_20px"
+        }
+      }
+    },
+
+    "colorPalette": {
+      "primary": {
+        "red": "#E53E3E",
+        "redLight": "#FF5555", 
+        "redDark": "#C53030",
+        "redAccent": "#FED7D7"
+      },
+      "secondary": {
+        "orange": "#FF8C00",
+        "yellow": "#FFD700",
+        "green": "#38A169",
+        "blue": "#3182CE"
+      },
+      "neutral": {
+        "white": "#FFFFFF",
+        "gray50": "#F7FAFC",
+        "gray100": "#EDF2F7",
+        "gray200": "#E2E8F0", 
+        "gray300": "#CBD5E0",
+        "gray400": "#A0AEC0",
+        "gray500": "#718096",
+        "gray600": "#4A5568",
+        "gray700": "#2D3748",
+        "gray800": "#1A202C",
+        "gray900": "#171923"
+      },
+      "semantic": {
+        "success": "#38A169",
+        "warning": "#D69E2E", 
+        "error": "#E53E3E",
+        "info": "#3182CE"
+      },
+      "backgrounds": {
+        "screen": "#F7FAFC",
+        "card": "#FFFFFF",
+        "header": "#FFF5F5",
+        "promotional": "#E53E3E"
+      }
+    },
+
+    "typography": {
+      "fontFamily": {
+        "primary": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+        "display": "SF Pro Display, system-ui, sans-serif"
+      },
+      "scale": {
+        "xs": "12px",
+        "sm": "14px", 
+        "base": "16px",
+        "lg": "18px",
+        "xl": "20px",
+        "2xl": "24px",
+        "3xl": "30px",
+        "4xl": "36px"
+      },
+      "hierarchy": {
+        "screenTitle": {
+          "fontSize": "30px",
+          "fontWeight": "700",
+          "lineHeight": "1.2",
+          "color": "#1A202C",
+          "usage": "main_page_titles"
+        },
+        "sectionHeader": {
+          "fontSize": "20px",
+          "fontWeight": "600", 
+          "lineHeight": "1.3",
+          "color": "#2D3748",
+          "usage": "section_titles_with_view_all"
+        },
+        "cardTitle": {
+          "fontSize": "16px",
+          "fontWeight": "600",
+          "lineHeight": "1.4", 
+          "color": "#2D3748",
+          "usage": "restaurant_names_product_titles"
+        },
+        "cardSubtitle": {
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "lineHeight": "1.4",
+          "color": "#718096", 
+          "usage": "delivery_time_rating_description"
+        },
+        "promotionalText": {
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "lineHeight": "1.3",
+          "color": "#FFFFFF",
+          "usage": "promotional_banners"
+        },
+        "categoryLabel": {
+          "fontSize": "12px",
+          "fontWeight": "500",
+          "lineHeight": "1.3",
+          "color": "#4A5568",
+          "usage": "category_names"
+        },
+        "priceText": {
+          "fontSize": "16px", 
+          "fontWeight": "700",
+          "lineHeight": "1.2",
+          "color": "#E53E3E",
+          "usage": "pricing_offers"
+        },
+        "badgeText": {
+          "fontSize": "10px",
+          "fontWeight": "600", 
+          "lineHeight": "1.2",
+          "color": "#FFFFFF",
+          "usage": "offer_badges_free_delivery"
+        }
+      }
+    },
+
+    "components": {
+      "cards": {
+        "promotionalCard": {
+          "borderRadius": "16px",
+          "backgroundColor": "#E53E3E",
+          "padding": "20px",
+          "minHeight": "160px",
+          "layout": "text_left_image_right",
+          "textColor": "#FFFFFF",
+          "features": ["background_image", "overlay_gradient", "cta_text"],
+          "shadow": "0 4px 12px rgba(229, 62, 62, 0.3)"
+        },
+        "categoryCard": {
+          "borderRadius": "12px",
+          "backgroundColor": "#FFFFFF", 
+          "padding": "12px",
+          "size": "80px_x_100px",
+          "layout": "icon_top_label_bottom",
+          "shadow": "0 2px 8px rgba(0, 0, 0, 0.1)",
+          "hover": "slight_scale_up"
+        },
+        "brandCard": {
+          "borderRadius": "12px",
+          "backgroundColor": "#FFFFFF",
+          "padding": "12px",
+          "size": "120px_x_140px", 
+          "layout": "logo_top_info_bottom",
+          "features": ["brand_logo", "rating", "delivery_time", "offer_badge"],
+          "shadow": "0 2px 8px rgba(0, 0, 0, 0.1)"
+        },
+        "dealCard": {
+          "borderRadius": "12px",
+          "backgroundColor": "#FFFFFF",
+          "aspectRatio": "1.2:1",
+          "layout": "image_top_content_bottom",
+          "features": ["food_image", "title", "price", "offer_badge"],
+          "shadow": "0 2px 8px rgba(0, 0, 0, 0.1)"
+        }
+      },
+
+      "badges": {
+        "offerBadge": {
+          "backgroundColor": "#E53E3E",
+          "color": "#FFFFFF",
+          "borderRadius": "6px",
+          "padding": "4px 8px",
+          "fontSize": "10px",
+          "fontWeight": "600",
+          "position": "top_right_absolute",
+          "variants": {
+            "free": "#38A169",
+            "discount": "#E53E3E", 
+            "new": "#3182CE"
+          }
+        },
+        "ratingBadge": {
+          "backgroundColor": "#38A169",
+          "color": "#FFFFFF",
+          "borderRadius": "4px",
+          "padding": "2px 6px",
+          "fontSize": "12px",
+          "fontWeight": "500",
+          "icon": "star"
+        }
+      },
+
+      "buttons": {
+        "primaryCTA": {
+          "backgroundColor": "#E53E3E",
+          "color": "#FFFFFF",
+          "borderRadius": "12px",
+          "padding": "12px 24px",
+          "fontSize": "16px",
+          "fontWeight": "600",
+          "shadow": "0 2px 8px rgba(229, 62, 62, 0.3)",
+          "hover": "darken_background"
+        },
+        "secondaryCTA": {
+          "backgroundColor": "#FFFFFF",
+          "color": "#E53E3E", 
+          "border": "1px solid #E53E3E",
+          "borderRadius": "12px",
+          "padding": "12px 24px",
+          "fontSize": "16px",
+          "fontWeight": "600"
+        },
+        "viewAllButton": {
+          "backgroundColor": "transparent",
+          "color": "#E53E3E",
+          "fontSize": "14px",
+          "fontWeight": "600",
+          "textDecoration": "none",
+          "hover": "underline"
+        }
+      },
+
+      "navigation": {
+        "tabBarItem": {
+          "activeState": {
+            "iconColor": "#E53E3E",
+            "labelColor": "#E53E3E",
+            "backgroundColor": "transparent"
+          },
+          "inactiveState": {
+            "iconColor": "#A0AEC0",
+            "labelColor": "#A0AEC0", 
+            "backgroundColor": "transparent"
+          },
+          "iconSize": "24px",
+          "labelSize": "12px"
+        },
+        "searchBar": {
+          "backgroundColor": "#FFFFFF",
+          "borderRadius": "12px",
+          "padding": "12px 16px",
+          "fontSize": "16px",
+          "placeholderColor": "#A0AEC0",
+          "border": "1px solid #E2E8F0",
+          "icon": "search_left_aligned"
+        }
+      },
+
+      "indicators": {
+        "carouselDots": {
+          "activeColor": "#E53E3E",
+          "inactiveColor": "#CBD5E0",
+          "size": "8px",
+          "spacing": "8px",
+          "position": "bottom_center"
+        },
+        "loadingSpinner": {
+          "color": "#E53E3E",
+          "size": "24px",
+          "strokeWidth": "2px"
+        }
+      }
+    },
+
+    "patterns": {
+      "sectionHeaders": {
+        "structure": ["title", "view_all_link"],
+        "layout": "space_between",
+        "padding": "20px",
+        "titleStyle": "sectionHeader",
+        "linkStyle": "viewAllButton"
+      },
+      
+      "carouselPatterns": {
+        "promotional": {
+          "autoScroll": true,
+          "duration": "4000ms",
+          "indicators": true,
+          "cardSpacing": "16px"
+        },
+        "categories": {
+          "autoScroll": false,
+          "showScrollIndicator": false,
+          "cardSpacing": "12px"
+        },
+        "brands": {
+          "autoScroll": false, 
+          "showScrollIndicator": false,
+          "cardSpacing": "16px"
+        }
+      },
+
+      "contentHierarchy": {
+        "promotionalFirst": "large_visual_impact_at_top",
+        "categoriesSecond": "easy_navigation_access",
+        "brandsThird": "trust_building_through_logos", 
+        "dealsLast": "conversion_focused_bottom"
+      },
+
+      "imagePatterns": {
+        "foodImages": {
+          "aspectRatio": "4:3",
+          "objectFit": "cover",
+          "borderRadius": "8px",
+          "overlay": "subtle_gradient_for_text"
+        },
+        "brandLogos": {
+          "aspectRatio": "1:1",
+          "objectFit": "contain",
+          "backgroundColor": "#FFFFFF",
+          "padding": "8px"
+        },
+        "categoryIcons": {
+          "size": "40px",
+          "style": "filled_colorful",
+          "backgroundColor": "category_specific_colors"
+        }
+      }
+    },
+
+    "interactions": {
+      "cardTaps": {
+        "feedback": "scale_down_0.95",
+        "duration": "150ms",
+        "easing": "ease_out"
+      },
+      "carouselSwipe": {
+        "resistance": "0.8",
+        "snapToCard": true,
+        "momentum": "natural"
+      },
+      "pullToRefresh": {
+        "enabled": true,
+        "color": "#E53E3E",
+        "threshold": "60px"
+      },
+      "infiniteScroll": {
+        "enabled": true,
+        "threshold": "200px_from_bottom",
+        "loadingIndicator": "spinner"
+      }
+    },
+
+    "spacing": {
+      "system": "8px_base_grid",
+      "scales": {
+        "xs": "4px",
+        "sm": "8px", 
+        "md": "12px",
+        "lg": "16px",
+        "xl": "20px",
+        "2xl": "24px",
+        "3xl": "32px",
+        "4xl": "40px"
+      },
+      "usage": {
+        "cardPadding": "12-16px",
+        "sectionPadding": "20px",
+        "cardGaps": "12-16px",
+        "sectionGaps": "24px",
+        "screenPadding": "20px"
+      }
+    },
+
+    "shadows": {
+      "card": "0 2px 8px rgba(0, 0, 0, 0.1)",
+      "cardHover": "0 4px 16px rgba(0, 0, 0, 0.15)",
+      "promotional": "0 4px 12px rgba(229, 62, 62, 0.3)",
+      "navigation": "0 -2px 8px rgba(0, 0, 0, 0.1)",
+      "modal": "0 8px 32px rgba(0, 0, 0, 0.2)"
+    },
+
+    "animations": {
+      "cardEntry": {
+        "type": "fade_up",
+        "duration": "300ms",
+        "delay": "staggered_50ms",
+        "easing": "ease_out"
+      },
+      "carouselTransition": {
+        "type": "slide",
+        "duration": "400ms", 
+        "easing": "cubic_bezier(0.4, 0, 0.2, 1)"
+      },
+      "pageTransition": {
+        "type": "slide_from_right",
+        "duration": "300ms",
+        "easing": "ease_out"
+      },
+      "microInteractions": {
+        "buttonPress": "scale_0.95_100ms",
+        "cardTap": "scale_0.98_150ms",
+        "badgeAppear": "scale_up_from_0_200ms"
+      }
+    },
+
+    "responsive": {
+      "breakpoints": {
+        "mobile": "320px - 768px",
+        "tablet": "768px - 1024px", 
+        "desktop": "1024px+"
+      },
+      "adaptations": {
+        "mobile": {
+          "carouselCards": "single_card_visible",
+          "gridColumns": 2,
+          "padding": "20px",
+          "fontSize": "base"
+        },
+        "tablet": {
+          "carouselCards": "1.5_cards_visible",
+          "gridColumns": 3,
+          "padding": "32px",
+          "fontSize": "slightly_larger"
+        },
+        "desktop": {
+          "carouselCards": "3_cards_visible", 
+          "gridColumns": 4,
+          "padding": "40px",
+          "fontSize": "larger"
+        }
+      }
+    },
+
+    "accessibility": {
+      "contrast": {
+        "textOnWhite": "minimum_4.5_to_1",
+        "textOnRed": "minimum_4.5_to_1",
+        "textOnImages": "use_overlay_for_contrast"
+      },
+      "touchTargets": {
+        "minimum": "44px",
+        "recommended": "48px",
+        "cardMinimum": "60px"
+      },
+      "semantics": {
+        "images": "meaningful_alt_text",
+        "buttons": "descriptive_labels",
+        "sections": "proper_headings",
+        "navigation": "clear_landmarks"
+      }
+    },
+
+    "contentGuidelines": {
+      "imagery": {
+        "foodPhotos": "high_quality_appetizing_well_lit",
+        "brandLogos": "official_high_resolution_consistent",
+        "categoryIcons": "simple_recognizable_colorful"
+      },
+      "copywriting": {
+        "promotional": "urgent_benefit_focused_clear_cta",
+        "descriptions": "concise_appetizing_informative",
+        "offers": "clear_savings_time_sensitive",
+        "categories": "simple_descriptive_one_word"
+      },
+      "dataDisplay": {
+        "ratings": "star_icon_plus_number",
+        "deliveryTime": "minutes_with_clock_icon", 
+        "pricing": "currency_symbol_prominent",
+        "offers": "percentage_or_amount_off"
+      }
+    },
+
+    "designPrinciples": {
+      "visual": [
+        "Food imagery should be the hero - high quality, appetizing photos drive engagement",
+        "Red/orange color scheme creates appetite appeal and urgency",
+        "Clean white backgrounds ensure food imagery pops",
+        "Consistent card-based layout creates scannable, organized content",
+        "Subtle shadows add depth without overwhelming the food imagery"
+      ],
+      "functional": [
+        "Promotional content gets prime real estate at the top of screen",
+        "Categories provide quick navigation to user's desired food type",
+        "Brand logos build trust and familiarity",
+        "Clear pricing and delivery information reduces friction",
+        "Offer badges create urgency and highlight value"
+      ],
+      "behavioral": [
+        "Horizontal scrolling encourages exploration of options",
+        "Large touch targets accommodate quick mobile interactions",
+        "Visual hierarchy guides users from discovery to action",
+        "Consistent interaction patterns reduce cognitive load",
+        "Loading states maintain engagement during data fetching"
+      ]
+    },
+
+    "implementation": {
+      "recommended": {
+        "framework": "React Native for mobile, React for web",
+        "stateManagement": "Redux Toolkit or Zustand",
+        "navigation": "React Navigation (mobile) or React Router (web)",
+        "styling": "Styled Components or Tailwind CSS",
+        "images": "Optimized WebP format with fallbacks",
+        "icons": "React Native Vector Icons or Lucide React"
+      },
+      "performance": {
+        "imageOptimization": "lazy_loading_progressive_enhancement",
+        "carouselOptimization": "virtualized_lists_for_large_datasets", 
+        "caching": "aggressive_image_caching_api_response_caching",
+        "bundling": "code_splitting_by_screen_or_feature"
+      },
+      "dataStructure": {
+        "promotional": {
+          "id": "string",
+          "title": "string",
+          "subtitle": "string", 
+          "imageUrl": "string",
+          "ctaText": "string",
+          "ctaAction": "string"
+        },
+        "category": {
+          "id": "string",
+          "name": "string",
+          "iconUrl": "string",
+          "color": "string"
+        },
+        "brand": {
+          "id": "string", 
+          "name": "string",
+          "logoUrl": "string",
+          "rating": "number",
+          "deliveryTime": "string",
+          "offers": "array"
+        },
+        "deal": {
+          "id": "string",
+          "title": "string",
+          "imageUrl": "string", 
+          "originalPrice": "number",
+          "discountedPrice": "number",
+          "badgeText": "string"
+        }
+      }
+    }
+  }
+}

@@ -1,23 +1,40 @@
-import logo from './logo.svg';
+import React, { useState } from 'react';
 import './App.css';
+import MyPanal from './pages/MyPanal';
+import MyDash from './pages/MyDash';
+import MyDesign from './pages/MyDesign';
+import Assignments from './pages/Assignments';
+import NavigationMenu from './components/NavigationMenu';
 
 function App() {
+  const [activeTab, setActiveTab] = useState('الرئيسية');
+
+  const handleTabChange = (tabId, tabLabel) => {
+    setActiveTab(tabLabel);
+  };
+
+  const renderCurrentPage = () => {
+    switch(activeTab) {
+      case 'الواجبات':
+        return <Assignments />;
+      case 'الرئيسية':
+      default:
+        return (
+          <>
+            <MyDesign />
+            <MyDash/>
+          </>
+        );
+    }
+  };
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+        {renderCurrentPage()}
+        <NavigationMenu 
+          activeTab={activeTab} 
+          onTabChange={handleTabChange} 
+        />
     </div>
   );
 }
