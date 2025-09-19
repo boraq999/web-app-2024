@@ -36,14 +36,15 @@ const NavigationMenu = ({ activeTab = 'Home', onTabChange }) => {
             bottom: '20px',
             left: '50%',
             transform: 'translateX(-50%)',
-            backgroundColor: '#FFFFFF',
             borderRadius: '24px',
             padding: '6px',
             display: 'flex',
             gap: '2px',
             boxShadow: '0 4px 20px rgba(0, 0, 0, 0.08)',
-            border: '1px solid #F0F0F0',
-            zIndex: 1000
+            border: '1px solid #F0F0F050',
+            zIndex: 1000,
+            backgroundColor: '#2E343C',
+            backdropFilter: 'blur(10px)',
         }}>
             {menuItems.map((item, index) => {
                 const isActive = activeTab === item.label;
@@ -54,6 +55,7 @@ const NavigationMenu = ({ activeTab = 'Home', onTabChange }) => {
                         onClick={() => handleTabClick(item)}
                         style={{
                             background: isActive ? '#F0F0F0' : 'transparent',
+                            background: isActive ? '#dddddd' : 'transparent',
                             border: 'none',
                             borderRadius: '20px',
                             padding: '12px 16px',
@@ -74,6 +76,7 @@ const NavigationMenu = ({ activeTab = 'Home', onTabChange }) => {
                         onMouseEnter={(e) => {
                             if (!isActive) {
                                 e.target.style.backgroundColor = '#F8F8F8';
+                                e.target.style.backgroundColor = '#374A58';
                             }
                         }}
                         onMouseLeave={(e) => {

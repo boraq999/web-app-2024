@@ -35,6 +35,14 @@ body {
   box-shadow: 0 20px 60px rgba(255, 107, 107, 0.3);
 }
 
+
+@media (max-width: 768px) {
+  .app-header{
+    margin-top: 0px !important;
+
+  }
+}
+
 .header-background {
   position: absolute;
   top: 0;
@@ -43,6 +51,8 @@ body {
   bottom: 0;
   background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
   background: linear-gradient(135deg, #202642 40%, #764ba2 80%, #115f6d 100%);
+  background: linear-gradient(135deg, #202642 40%, #030a11 80%, #3b4958 100%);
+  
   opacity: 0.95;
 }
 
